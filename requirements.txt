@@ -1,0 +1,5 @@
+ttkbootstrap>=1.10.1
+pandas>=2.1
+matplotlib>=3.8
+requests>=2.31
+python-dotenv>=1.0
